@@ -4,22 +4,31 @@
     ".rules/*.md",
     "rules/*.md",
     "cursor/rules/*.md",
-    "~/.pi/agent/rules/*.md"
+    "~/.pi/agent/rules/*.md",
+    "~/.pi/agent/AGENTS.md"
   ],
-  "defaultModel": "MiniMax-M3",
-  "defaultProvider": "minimax",
+  "defaultModel": "ollama/deepseek-v4.1-flash:cloud",
+  "defaultProvider": "sheenazien",
   "defaultThinkingLevel": "medium",
-  "lastChangelogVersion": "0.79.3",
+  "lastChangelogVersion": "1.6.1",
   "packages": [
     "npm:@ollama/pi-web-search",
-    "https://github.com/davebcn87/pi-autoresearch",
-    "npm:pi-mcp-adapter"
+    "npm:pi-mcp-adapter",
+    "npm:pi-init",
+    "npm:@fradser/pi-memory"
   ],
   "theme": "gruvbox",
   "hideThinkingBlock": false,
   "editorPaddingX": 1,
-  "showHardwareCursor": false,
+  "showHardwareCursor": true,
   "followUpMode": "all",
   "enableSkillCommands": true,
-  "steeringMode": "one-at-a-time"
+  "steeringMode": "one-at-a-time",
+  "tuiMode": "fullscreen",
+  "extensions": [
+    "-builtin:mcp"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1"
+  }
 }
