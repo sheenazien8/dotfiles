@@ -272,3 +272,10 @@ export PATH="/Users/sheenazien8/.antigravity/antigravity/bin:$PATH"
 # export OLLAMA_HOST=https://ollama.com
 # export OLLAMA_HOST=0.0.0.0:11435
 export PATH="/opt/homebrew/opt/postgresql@18/bin:$PATH"
+
+# Lerd
+export PATH="/Users/sheenazien8/.local/share/lerd/bin:$PATH"
+
+# Lerd completions
+fpath=(/Users/sheenazien8/.local/share/zsh/site-functions $fpath)
+autoload -Uz compinit && compinit
