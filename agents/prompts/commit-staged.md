@@ -2,4 +2,5 @@
 description: commit my staged files
 ---
 
-check and commit the staged files with the simple related changes message 
+please create a commit messages base on my staged files, then ensure that the message should related with it and make it simple
+
