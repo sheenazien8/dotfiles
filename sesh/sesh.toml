@@ -58,11 +58,23 @@ path = "~/Documents/Code/antikode/xlabs-cms"
 name = "lakasir-project"
 path = "~/Documents/Code/lakasir-project/lakasir"
 startup_command = "update_tmux_window_name"
-windows = ["lakasir_flutter"]
+windows = ["lakasir_pos_flutter", "lakasir_module", "lakasir_warehouse", "lakasir_cloud"]
 
 [[window]]
-name = "lakasir_flutter"
-path = "~/Documents/Code/lakasir-project/lakasir_flutter"
+name = "lakasir_pos_flutter"
+path = "~/Documents/Code/lakasir-project/lakasir_pos_flutter"
+
+[[window]]
+name = "lakasir_module"
+path = "~/Documents/Code/lakasir-project/lakasir-module"
+
+[[window]]
+name = "lakasir_warehouse"
+path = "~/Documents/Code/lakasir-project/warehouse-module"
+
+[[window]]
+name = "lakasir_cloud"
+path = "~/Documents/Code/lakasir-project/lakasir-cloud"
 
 
 # ANTIKODE
@@ -70,7 +82,7 @@ path = "~/Documents/Code/lakasir-project/lakasir_flutter"
 name = "antikode"
 path = "~/Documents/Code/antikode/agung-toyota-cms"
 startup_command = "update_tmux_window_name"
-windows = ["artotel-cms", "kahf-cms", "anticms", "compass-nfc", "drupal-decoupled-cms", "lightplus"]
+windows = ["artotel-cms", "kahf-cms", "anticms", "compass-nfc", "drupal-decoupled-cms", "lightplus", "frisian-flag", "parama"]
 
 [[window]]
 name = "artotel-cms"
@@ -95,6 +107,14 @@ path = "~/Documents/Code/antikode/drupal-decoupled-cms"
 [[window]]
 name = "lightplus"
 path = "~/Documents/Code/antikode/lightplus"
+
+[[window]]
+name = "frisian-flag"
+path = "~/Documents/Code/antikode/frisian-flag"
+
+[[window]]
+name = "parama"
+path = "~/Documents/Code/antikode/paranama"
 
 # UBEATZ
 [[session]]
