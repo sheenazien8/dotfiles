@@ -1,0 +1,11 @@
+#!/bin/sh
+
+if [ -r /proc/meminfo ]; then
+    awk '/MemTotal/ {t = $2} /MemAvailable/ {a = $2} END {printf "%.1fG/%.0fG", (t - a) / 1048576, t / 1048576}' /proc/meminfo
+else
+    vm_stat | awk -v total="$(sysctl -n hw.memsize)" -v page="$(sysctl -n hw.pagesize)" '
+        /Pages active/ {a = $3}
+        /Pages wired/ {w = $4}
+        /Pages occupied by compressor/ {c = $5}
+        END {printf "%.1fG/%.0fG", (a + w + c) * page / 1073741824, total / 1073741824}'
+fi
